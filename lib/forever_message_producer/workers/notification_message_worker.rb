@@ -1,6 +1,5 @@
 module ForeverMessageProducer
   require 'sidekiq'
-  require 'sidekiq/worker'
 
   class NotificationMessageWorker
     include Sidekiq::Worker

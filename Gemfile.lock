@@ -1,17 +1,23 @@
 PATH
   remote: .
   specs:
-    forever_message_producer (0.4.0)
+    forever_message_producer (0.5.2)
+      redis (>= 4.0)
       sidekiq (>= 5)
 
 GEM
   remote: https://rubygems.org/
   specs:
-    connection_pool (2.2.3)
+    connection_pool (3.0.3)
     diff-lcs (1.4.4)
-    rack (2.2.3)
+    json (3.3.0)
+    logger (1.7.0)
+    rack (3.2.9)
     rake (10.5.0)
-    redis (4.2.5)
+    redis (5.4.1)
+      redis-client (>= 0.22.0)
+    redis-client (0.32.0)
+      connection_pool
     rspec (3.10.0)
       rspec-core (~> 3.10.0)
       rspec-expectations (~> 3.10.0)
@@ -25,10 +31,12 @@ GEM
       diff-lcs (>= 1.2.0, < 2.0)
       rspec-support (~> 3.10.0)
     rspec-support (3.10.1)
-    sidekiq (6.1.2)
-      connection_pool (>= 2.2.2)
-      rack (~> 2.0)
-      redis (>= 4.2.0)
+    sidekiq (8.1.8)
+      connection_pool (>= 3.0.0)
+      json (>= 2.16.0)
+      logger (>= 1.7.0)
+      rack (>= 3.2.0)
+      redis-client (>= 0.29.0)
 
 PLATFORMS
   ruby
@@ -40,4 +48,4 @@ DEPENDENCIES
   rspec (~> 3.0)
 
 BUNDLED WITH
-   2.1.4
+  4.1.2
